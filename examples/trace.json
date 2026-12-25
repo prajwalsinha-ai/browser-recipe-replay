@@ -1,0 +1,5 @@
+[
+  {"action": "goto", "url": "https://example.com/console", "label": "Open console"},
+  {"action": "click", "label": "Open app", "target": {"selector": "#open-app", "text": "Open app"}},
+  {"action": "fill", "label": "Release notes", "target": {"selector": "#notes", "aria": "Release notes"}, "value": "Fixes and new levels"}
+]
