@@ -1,0 +1,11 @@
+{
+  "name": "prepare-app-release",
+  "version": 1,
+  "first_run": {"tokens": 110000, "seconds": 46, "model_calls": 1},
+  "steps": [
+    {"action": "goto", "url": "https://example.com/console", "label": "Open console"},
+    {"action": "click", "label": "Open app", "target": {"selector": "#open-app", "text": "Open app", "aria": "Open app"}},
+    {"action": "fill", "label": "Release notes", "target": {"selector": "#notes", "aria": "Release notes"}, "value": "Fixes and new levels"},
+    {"action": "click", "label": "Review release", "target": {"selector": "#review", "text": "Review release"}}
+  ]
+}
